@@ -1,0 +1,45 @@
+{
+"update_url": "https://clients2.google.com/service/update2/crx",
+
+  "manifest_version": 3,
+  "name": "eBay Research Helper",
+  "version": "1.0.3",
+  "description": "View full metrics while doing eBay product research.",
+  "permissions": ["storage", "cookies"],
+  "host_permissions": ["https://*.ebay.com/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "eBay Research Helper"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.ebay.com/sh/research*"],
+      "js": ["ebay-content.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["*://sellthru.net/*"],
+      "js": ["sellthru-content.js"],
+      "run_at": "document_start",
+      "type": "module"
+    }
+  ],
+  "icons": {
+    "16": "/icons/icon-16.png",
+    "32": "/icons/icon-32.png",
+    "48": "/icons/icon-48.png",
+    "64": "/icons/icon-64.png",
+    "96": "/icons/icon-96.png",
+    "128": "/icons/icon-128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["injected.js"],
+      "matches": ["https://www.ebay.com/*"]
+    }
+  ]
+}

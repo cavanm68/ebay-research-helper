@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 15px;
+        width: 320px;
+      }
+
+      h2 {
+        margin-top: 0;
+        font-size: 16px;
+      }
+
+      .toggle {
+        margin-bottom: 10px;
+      }
+
+      .toggle label {
+        display: flex;
+        align-items: center;
+        font-size: 14px;
+      }
+
+      .toggle input {
+        margin-right: 10px;
+      }
+
+      #metrics {
+        margin-top: 12px;
+        font-size: 13px;
+        padding: 8px;
+        background-color: #f7f7f7;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+
+      .metric {
+        margin-bottom: 6px;
+      }
+
+      #overlayPosition {
+        margin-top: 10px;
+        font-size: 13px;
+      }
+
+      .button-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: stretch;
+        gap: 10px;
+        margin-top: auto;
+        max-width: 280px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+
+
+
+      .save-button {
+        flex: 1;
+        padding: 10px 12px;
+        font-size: 13px;
+        text-align: center;
+        white-space: nowrap;
+        letter-spacing: 0.1px;
+        border: 1px solid #ccc;
+        background-color: rgb(223, 223, 223);
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      .disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+        pointer-events: none;
+      }
+      .tooltip-icon {
+        display: inline-block;
+        font-family: sans-serif;
+        font-weight: bold;
+        font-size: 12px;
+        width: 16px;
+        height: 16px;
+        line-height: 16px;
+        text-align: center;
+        border-radius: 50%;
+        background-color: #ddd;
+        color: #333;
+        margin-left: 6px;
+        cursor: help;
+        vertical-align: middle;
+      }
+      details > summary {
+        font-size: 1.2em; 
+        font-weight: bold; 
+        margin-bottom: 0.5em; 
+        cursor: pointer; 
+      }
+
+      details > .metric {
+        padding-left: 1em; 
+        margin-bottom: 0.5em; 
+        font-size: 0.95em; 
+      }
+
+
+    </style>
+  </head>
+  <body>
+    <h2>🚀 eBay Research Helper</h2>
+    <p><a href="https://www.ebay.com/sh/research" target="_blank" rel="noopener noreferrer">Go to eBay Research</a></p>
+
+
+    <div id="metrics">
+        <div class="metric">Please open in eBay Research to view metrics.</div>
+      </div>
+
+      
+    <br>
+    <div class="button-row">
+      <button id="saveJSON" class="save-button">💾 Save to JSON</button>
+    </div>
+    <p style="text-align: center;">Join the discord server for updates, support and opportunities. <a href="https://discord.gg/DhkSTasx3" target="_blank" rel="noopener noreferrer">Join here ➔</a></p>
+    <p style="text-align: center;">Try SellThru - free at <a href="https://sellthru.net" target="_blank" rel="noopener noreferrer">sellthru.net ➔</a></p>
+    <br>
+
+  <!--
+    <button
+        id="testTerapeak"
+        class="save-button"
+        style="margin-top: 10px; width: 100%;">
+        Test Terapeak
+    </button>
+
+    <button
+        id="testDrafts"
+        class="save-button"
+        style="margin-top: 10px; width: 100%;">
+        Test Drafts
+    </button>
+  -->
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
